@@ -1,15 +1,9 @@
+import Chatbot from "./components/Chatbot";
 
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
-
-function App() {
+export default function App() {
   return (
-    <>
-      <Navbar />
-
-      <Footer />
-    </>
+    <div className="bg-gray-100 min-h-screen">
+      <Chatbot />
+    </div>
   );
 }
-
-export default App;
