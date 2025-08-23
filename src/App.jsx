@@ -1,9 +1,15 @@
-import React from 'react'
+
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 
 function App() {
   return (
-    <h1>hello , to kaise ho app log </h1>
-  )
+    <>
+      <Navbar />
+
+      <Footer />
+    </>
+  );
 }
 
-export default App
+export default App;
